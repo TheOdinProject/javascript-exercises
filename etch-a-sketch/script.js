@@ -5,8 +5,6 @@ let squareNumber = 16
 
 let createCards = () => {
     for(let i = 0; i < (squareNumber*squareNumber); i++) {
-        addCard+= `<div class="cards"> </div>`;
-        console.log("div created")
     }
     container.innerHTML = addCard
 
