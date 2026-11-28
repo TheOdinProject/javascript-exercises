@@ -1,0 +1,96 @@
+:root {
+    --calc-width: min(100vw, 450px);
+    --key-size: calc(var(--calc-width) * 0.18);
+    --gap: calc(var(--calc-width) * 0.045);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.calculator {
+    height: 100vh;
+    width: var(--calc-width);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.screen {
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    flex: 1;
+    align-items: end;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    padding-right: 50px;
+}
+
+.keyboard-container {
+    width: 100%;
+    display: flex;
+    background-color: black;
+    padding: 7%;
+}
+
+.keyboard {
+    display: grid;
+    grid-template-columns: repeat(4,var(--key-size));
+    grid-auto-rows: var(--key-size);
+    gap: var(--gap);
+    justify-content: space-between;
+    
+
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: blue;
+    border-radius: 100%;
+    width: var(--key-size);
+    height: var(--key-size);
+    font-size: calc(var(--key-size) * 0.38);
+    color: white;
+    background-color: rgb(33, 33, 33);
+    border: none;
+    transition: transform 0.15s ease ;
+}
+
+
+
+.btn0 , .btn1 {
+    color: red;
+}
+
+.btn3,.btn7,.btn11,.btn15 {
+    background-color: rgb(65, 65, 65);
+}
+
+.btn19 {
+    background-color: rgb(15, 129, 81);
+}
+
+.btns:active {
+    transform: scale(0.95);
+}
+
+
+
+
+.calcul {
+    color: white;
+    font-size: 2rem;
+
+}
+
+.result {
+    color: rgba(255, 255, 255, 0.732);
+    position: relative;
+    font-size: 1.8rem;
+    top: 40px;
+}
