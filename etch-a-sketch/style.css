@@ -1,0 +1,13 @@
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 720px;
+    height: 720px;
+}
+
+.cards {
+    box-sizing: border-box;
+    background-color: red;
+    border: 1px solid black;
+}
