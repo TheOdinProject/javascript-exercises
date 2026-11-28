@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scisor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            padding: 14px;
+        } 
+
+        .btn-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .btn {
+            padding: 20px 80px;
+            border-radius: 14px;
+            border: 1px solid black;
+            font-size: 1.5rem;
+            transition: transform 0.15s ease;
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+            
+        }
+
+        .rock {
+            background-color: gray;
+        }
+
+        .rock:hover {
+            background-color: rgb(51, 51, 51);   
+            color: white;
+        }
+
+        .paper:hover {
+            background-color: rgb(192, 192, 192);
+        }
+
+        .scisor {
+            background-color: rgba(203, 7, 7, 0.719);
+        }
+
+        .scisor:hover {
+            background-color: red;
+        }
+
+        p {
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .score {
+            font-family: 'Black Ops One', sans-serif;
+            font-variant-numeric: tabular-nums;
+            position: fixed;
+            top : 12vh
+        }
+
+        .result {
+            font-weight: 900;
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <p class="score"></p>
+    <p class="result-msg"></p>
+    <p class="result"></p>
+    <div class="btn-container">
+        <button class="btn rock">Rock</button>
+        <button class="btn paper">Paper</button>
+        <button class="btn scisor">Scisor</button>
+    </div>
+</body>
+    <script src="script.js"></script>
+</html>
