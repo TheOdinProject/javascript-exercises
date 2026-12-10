@@ -1,44 +1,44 @@
 const contains = require("./contains");
 
 describe("simple object", () => {
-  test("finds contained number", () => {
+  test("finds present number", () => {
     const object = { property: 44 };
 
     expect(contains(object, 44)).toBe(true);
   });
 
-  test.skip("finds contained string", () => {
+  test.skip("finds present string", () => {
     const object = { property: "foo" };
 
     expect(contains(object, "foo")).toBe(true);
   });
 
-  test.skip("finds contained NaN", () => {
+  test.skip("finds present NaN value", () => {
     const object = { property: NaN };
 
     expect(contains(object, NaN)).toBe(true);
   });
 
-  test.skip("finds contained null", () => {
+  test.skip("finds present null value", () => {
     const object = { property: null };
 
     expect(contains(object, null)).toBe(true);
   });
 
-  test.skip("finds contained value when not 'first' property", () => {
+  test.skip("finds value when present but not in 'first' property", () => {
     const object = { property1: "foo", property2: "bar" };
 
     expect(contains(object, "bar")).toBe(true);
   });
 
-  test.skip("finds an array", () => {
+  test.skip("finds a present array", () => {
     const arrayToFind = [42];
     const object = { property: arrayToFind };
 
     expect(contains(object, arrayToFind)).toBe(true);
   });
 
-  test.skip("finds an object", () => {
+  test.skip("finds a present object", () => {
     const objectToFind = { property: 42 };
     const object = { property: objectToFind };
 
@@ -67,25 +67,25 @@ describe("simple object", () => {
 });
 
 describe("nested objects", () => {
-  test.skip("finds contained number", () => {
+  test.skip("finds present number", () => {
     const object = { property: { nestedProperty: 44 } };
 
     expect(contains(object, 44)).toBe(true);
   });
 
-  test.skip("finds contained string", () => {
+  test.skip("finds present string", () => {
     const object = { property: { nestedProperty: "foo" } };
 
     expect(contains(object, "foo")).toBe(true);
   });
 
-  test.skip("finds contained null", () => {
+  test.skip("finds present null", () => {
     const object = { property: { nestedProperty: null } };
 
     expect(contains(object, null)).toBe(true);
   });
 
-  test.skip("finds contained value when not in the 'first' nested object", () => {
+  test.skip("finds value when present but not in the 'first' nested object", () => {
     const object = {
       property1: { nestedProperty: "foo" },
       property2: { nestedProperty: "bar" },
@@ -94,13 +94,13 @@ describe("nested objects", () => {
     expect(contains(object, "bar")).toBe(true);
   });
 
-  test.skip("finds contained value when nested within an array", () => {
+  test.skip("finds value when present and nested within an array", () => {
     const object = { property: ["bar"] };
 
     expect(contains(object, "bar")).toBe(true);
   });
 
-  test.skip("finds an array", () => {
+  test.skip("finds a present array", () => {
     const nonPrimitive = [42];
     const object = { property: { nestedProperty: nonPrimitive } };
 
@@ -116,7 +116,7 @@ describe("nested objects", () => {
     expect(contains(object, "not here!")).toBe(false);
   });
 
-  test.skip("finds value in a very deeply nested object", () => {
+  test.skip("finds value present in a very deeply nested object", () => {
     const object = {
       property: {
         nestedProperty: {
@@ -130,7 +130,7 @@ describe("nested objects", () => {
     expect(contains(object, "foo")).toBe(true);
   });
 
-  test.skip("finds value contained in a very complex object", () => {
+  test.skip("finds value present in a very complex object", () => {
     const object = {
       property1: {
         nestedProperty: {
@@ -156,3 +156,4 @@ describe("nested objects", () => {
     expect(contains(object, "find me!")).toBe(true);
   });
 });
+
